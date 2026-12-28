@@ -1010,6 +1010,12 @@ Estimated Cost
 
 ---
 
+## UI
+
+- [ ] Close/Open Sidebar
+
+---
+
 ## Near-Term
 
 - [ ] Async Queue (Redis + Dramatiq)
